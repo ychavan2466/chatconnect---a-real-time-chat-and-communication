@@ -6,9 +6,9 @@ ChatConnect is a modern real-time chat application developed using **Kotlin**, *
 
 ## 🔗 Demo
 
-**[https://drive.google.com/file/d/15Fwk0cK2KxOVkKgGh7d-6DQneYTK5A0H/view?usp=drivesdk](#)**  
+**[https://drive.google.com/file/d/1x50YKS0AiB8UvoExek4dEu-vt0PvJ0vR/view?usp=drive_link](#)**  
 
-**[https://github.com/OmkarShrikantMane/android-chatconnect.git](#)**
+**[https://github.com/ychavan2466/chatconnect---a-real-time-chat-and-communication](#)**
 
 ---
 
